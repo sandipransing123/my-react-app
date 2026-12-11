@@ -1,12 +1,25 @@
+// import React from 'react'
+
+// const App = () => {
+//     const user = 'Sandip'
+//     const age = 23
+//   return (
+//     <div>
+//         <h1>Username is {user}, {age}</h1>
+//         <button>Change User</button>
+
+//     </div>
+//   )
+// }
+
+// export default App
+
+
 import React from 'react'
 
 const App = () => {
-    const user = 'Sandip'
   return (
-    <div>
-        <h1>Username is {user}</h1>
-        <button>Change User</button>
-    </div>
+    <div>App</div>
   )
 }
 
