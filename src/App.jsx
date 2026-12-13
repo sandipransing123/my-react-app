@@ -31,10 +31,19 @@
 import React from 'react'
 
 const App = () => {
+
+
+  const submitHandler = (e) =>{
+    e.preventDefault()
+
+    console.log("Submitted")
+  }
+
   return (
     <div>
-      <form>
-        <input></input>
+      <form onSubmit={(e)=>{
+        submitHandler(e)
+      }}>
       </form>
     </div>
   )
