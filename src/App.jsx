@@ -43,9 +43,11 @@ const App = () => {
     <div>
       <form onSubmit={(e)=>{
         submitHandler(e)
-      }}>
-      </form>
+      }}> 
+      <input className='px-4 rounded py-3 text-xl type="text"></input>
+      <button className='px-4 text-white py-3 m-5></button>
     </div>
+
   )
 }
 
