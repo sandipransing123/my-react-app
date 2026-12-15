@@ -52,3 +52,10 @@ const App = () => {
 }
 
 export default App
+
+
+const myElement = React.createElement('h1', {}, 'I do not use JSX!');
+
+createRoot(document.getElementById('root')).render(
+  myElement
+);
