@@ -28,30 +28,9 @@
 // export default App
 
 
-// import React from 'react'
-
-// const App = () => {
 
 
-//   const submitHandler = (e) =>{
-//     e.preventDefault()
-
-//     console.log("Submitted")
-//   }
-
-//   return (
-//     <div>
-//       <form onSubmit={(e)=>{
-//         submitHandler(e)
-//       }}> 
-//       <input className='px-4 rounded py-3 text-xl type="text"></input>
-//       <button className='px-4 text-white py-3 m-5></button>
-//     </div>
-
-//   )
-// }
-
-// export default App
+//Two Way Binding in React
 
 
 import React, { useState } from 'react'
@@ -67,7 +46,24 @@ const App = () => {
   }
 
   return (
-    <div>App</div>
+    <div>
+      <form onSubmit={(e)=>{
+        submitHandler(e)
+      }}>
+        <input
+        value={username}
+        onChange={(e)=>{
+          setUsername(e.target.value)
+        }}
+        className='px-4 rounded py-3 text-xl m-5'
+        type="text"
+        placeholder='Enter your name'
+        />
+
+        <button className='px-4 text-white py-3 m-5 text-xl font-semibold bg-emerald-600 rounded'>Submit</button>
+
+      </form>
+    </div>
   )
 }
 
