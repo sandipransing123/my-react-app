@@ -76,7 +76,9 @@ import React from 'react'
 
 const App = () => {
   return (
-    <div>App</div>
+    <nav className='bg-gray-800 text-white px-4 py-3 flex justify-between items-center'>
+
+    </nav>
   )
 }
 
