@@ -86,6 +86,22 @@ export default App
 
 
 
+function Football() {
+  const shoot = () => {
+    alert("Great Shot!");
+  }
+
+  return (
+    <button onClick={shoot}>Take the shot!</button>
+  );
+}
+
+createRoot(document.getElementById('root')).render(
+  <Football />
+);
+
+
+
 
 
 
