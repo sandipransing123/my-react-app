@@ -76,8 +76,14 @@ import React from 'react'
 
 const App = () => {
   return (
-    <nav className='bg-gray-800 text-white px-4 py-3 flex justify-between items-center'>
-
+    <nav className= 'flex items-center py-5 px-10 justify-between'>
+      <h2> Sandip </h2>
+      <div className= 'flex gap-5 items-center'>
+        <h4>About</h4>
+        <h4>Contact</h4>
+        <h4>Services</h4>
+        <h4>Your Account</h4>
+      </div>
     </nav>
   )
 }
@@ -85,20 +91,6 @@ const App = () => {
 export default App
 
 
-
-function Football() {
-  const shoot = () => {
-    alert("Great Shot!");
-  }
-
-  return (
-    <button onClick={shoot}>Take the shot!</button>
-  );
-}
-
-createRoot(document.getElementById('root')).render(
-  <Football />
-);
 
 
 
