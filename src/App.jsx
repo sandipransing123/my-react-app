@@ -93,6 +93,31 @@ export default App
 
 
 
+import { useState } from 'react'
+import './App.css'
+
+const App = () => {
+  const [count, setCount] = useState(0)
+
+  return (
+    <div className="app-container">
+      <h1>Welcome to React</h1>
+      <p>Edit <code>src/App.jsx</code> and save to see your changes.</p>
+
+      <div className="card">
+        <button onClick={() => setCount(count + 1)}>
+          Count is {count}
+        </button>
+      </div>
+    </div>
+  )
+}
+
+export default App
+
+
+
+
 
 
 
