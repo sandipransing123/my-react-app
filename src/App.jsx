@@ -125,6 +125,41 @@ createRoot(document.getElementById('root')).render(
 );
 
 
+import { useState } from 'react';
+import './Navbar.css';
+
+const Navbar = () => {
+  const [isOpen, setIsOpen] = useState(false);
+
+  return (
+    <nav className="navbar">
+      <div className="nav-logo">
+        <a href="/">MyBrand</a>
+      </div>
+
+      {/* Navigation Links */}
+      <ul className={`nav-links ${isOpen ? 'open' : ''}`}>
+        <li><a href="#home" onClick={() => setIsOpen(false)}>Home</a></li>
+        <li><a href="#about" onClick={() => setIsOpen(false)}>About</a></li>
+        <li><a href="#services" onClick={() => setIsOpen(false)}>Services</a></li>
+        <li><a href="#contact" onClick={() => setIsOpen(false)}>Contact</a></li>
+      </ul>
+
+      {/* Hamburger Toggle Button for Mobile */}
+      <button 
+        className="nav-toggle" 
+        onClick={() => setIsOpen(!isOpen)}
+        aria-label="Toggle navigation"
+      >
+        {isOpen ? '✕' : '☰'}
+      </button>
+    </nav>
+  );
+};
+
+export default Navbar;
+
+
 
 
 
