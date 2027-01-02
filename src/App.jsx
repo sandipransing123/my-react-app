@@ -72,25 +72,39 @@
 
 
 
+// import React from 'react'
+
+// const App = () => {
+//   return (
+//     <nav className= 'bg-gray-800 flex items-center py-5 px-10 justify-between'>
+//       <h2 className= 'text-2xl text-white'> Sandip </h2>
+//       <div className= 'flex gap-10 items-center'>
+//         <h4 className= 'text-xl text-white'>Contact</h4>
+//         <h4 className= 'text-xl text-white'>Services</h4>
+//         <h4 className= 'text-xl text-white'>About</h4>
+//         <h4 className= 'text-xl text-white'>Your Account</h4>
+//       </div>
+//     </nav>
+//   )
+// }
+
+// export default App
+
+
+
+
 import React from 'react'
+import Card from './components/Card'
 
 const App = () => {
   return (
-    <nav className= 'bg-gray-800 flex items-center py-5 px-10 justify-between'>
-      <h2 className= 'text-2xl text-white'> Sandip </h2>
-      <div className= 'flex gap-10 items-center'>
-        <h4 className= 'text-xl text-white'>Contact</h4>
-        <h4 className= 'text-xl text-white'>Services</h4>
-        <h4 className= 'text-xl text-white'>About</h4>
-        <h4 className= 'text-xl text-white'>Your Account</h4>
-      </div>
-    </nav>
+    <div>
+      <Card />
+    </div>
   )
 }
 
 export default App
-
-
 
 
 
